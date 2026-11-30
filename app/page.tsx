@@ -1622,7 +1622,7 @@ export default function LandingPage() {
         {/* WhatsApp Flutuante */}
         <div className="fixed bottom-6 right-6 z-50">
           <a
-            href="https://wa.me/55981554037?text=Olá! Gostaria de saber mais sobre os cursos do Everest! 🎯"
+            href="https://wa.me/5571920071398?text=Olá! Gostaria de saber mais sobre o Intensivo EAOF 2027! 🎯"
             target="_blank"
             rel="noopener noreferrer"
             className="group"
