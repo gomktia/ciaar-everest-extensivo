@@ -53,9 +53,19 @@ export default function LandingPage() {
   const precoParcelado = "até 12x de R$ 95,03";
   const precoPix = "4x via Pix (Pagaleve)";
   const economia = "R$ 360,00";
-  const checkoutSvaUrl = "https://pay.cakto.com.br/38y37p6_1389696";
-  const precoSva = "R$ 320,00";
-  const precoSvaParcelado = "até 12x de R$ 33,06";
+  // Combo sem SVA e cursos avulsos: o Tiago pediu todas as formas de compra na página (30/11).
+  // Parcelas conferidas no checkout de cada produto na Cakto.
+  const comboSemSva = {
+    checkout: "https://pay.cakto.com.br/g9ith82_1264642",
+    preco: "R$ 640,00",
+    parcelado: "até 12x de R$ 66,11",
+  };
+  const cursosAvulsos = [
+    { nome: "Intensivo de Português", preco: "R$ 320,00", parcelado: "12x de R$ 33,06", checkout: "https://pay.cakto.com.br/sh9oxcc" },
+    { nome: "Intensivo de Redação", preco: "R$ 300,00", parcelado: "12x de R$ 30,99", checkout: "https://pay.cakto.com.br/e5bp9vp" },
+    { nome: "Intensivo de Regulamentos", preco: "R$ 340,00", parcelado: "12x de R$ 35,12", checkout: "https://pay.cakto.com.br/365nody_1266123" },
+    { nome: "Intensivo de SVA", preco: "R$ 320,00", parcelado: "12x de R$ 33,06", checkout: "https://pay.cakto.com.br/38y37p6_1389696" },
+  ];
 
   return (
     <>
@@ -427,21 +437,41 @@ export default function LandingPage() {
                 </div>
               </div>
 
-              {/* Turma avulsa — Intensivo de SVA */}
-              <div className="mt-12 px-2">
-                <div className="flex flex-col sm:flex-row items-center justify-between gap-4 rounded-2xl border-2 border-blue-400/40 bg-gradient-to-br from-slate-800/90 to-slate-900/90 p-6 text-center sm:text-left">
+              {/* Outras formas de investir: combo sem SVA e cada curso avulso */}
+              <div className="mt-12 px-2 space-y-6">
+                <h3 className="text-center text-2xl font-bold text-white">Outras formas de investir</h3>
+
+                <div className="flex flex-col sm:flex-row items-center justify-between gap-4 rounded-2xl border-2 border-orange-400/40 bg-gradient-to-br from-slate-800/90 to-slate-900/90 p-6 text-center sm:text-left">
                   <div>
-                    <p className="text-xs font-bold tracking-wide text-blue-300">NOVA TURMA</p>
-                    <h3 className="mt-1 text-2xl font-bold text-white">Intensivo de SVA</h3>
+                    <p className="text-xs font-bold tracking-wide text-orange-300">NÃO VAI FAZER SVA?</p>
+                    <h4 className="mt-1 text-2xl font-bold text-white">Combo Português + Regulamentos + Redação</h4>
                     <p className="mt-1 text-gray-300">
-                      {precoSva} ou <span className="font-semibold text-blue-300">{precoSvaParcelado}</span>
+                      {comboSemSva.preco} ou <span className="font-semibold text-orange-300">{comboSemSva.parcelado}</span>
                     </p>
                   </div>
-                  <a href={checkoutSvaUrl} target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto">
-                    <Button size="lg" className="h-auto w-full sm:w-auto whitespace-normal bg-gradient-to-r from-blue-500 to-cyan-600 hover:from-blue-600 hover:to-cyan-700 text-white font-bold px-6 py-4 border-0">
-                      Quero só o SVA
+                  <a href={comboSemSva.checkout} target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto">
+                    <Button size="lg" className="h-auto w-full sm:w-auto whitespace-normal bg-gradient-to-r from-orange-500 to-red-600 hover:from-orange-600 hover:to-red-700 text-white font-bold px-6 py-4 border-0">
+                      Quero o combo sem SVA
                     </Button>
                   </a>
+                </div>
+
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  {cursosAvulsos.map((curso) => (
+                    <div key={curso.nome} className="flex flex-col gap-3 rounded-xl border border-blue-400/30 bg-slate-900/80 p-5 text-center sm:text-left">
+                      <div>
+                        <h4 className="text-lg font-bold text-white">{curso.nome}</h4>
+                        <p className="text-gray-300">
+                          {curso.preco} ou <span className="font-semibold text-blue-300">{curso.parcelado}</span>
+                        </p>
+                      </div>
+                      <a href={curso.checkout} target="_blank" rel="noopener noreferrer" className="mt-auto">
+                        <Button className="h-auto w-full whitespace-normal bg-gradient-to-r from-blue-500 to-cyan-600 hover:from-blue-600 hover:to-cyan-700 text-white font-bold py-3 border-0">
+                          Comprar só este curso
+                        </Button>
+                      </a>
+                    </div>
+                  ))}
                 </div>
               </div>
 
@@ -1299,9 +1329,10 @@ export default function LandingPage() {
               </div>
 
               <div className="max-w-3xl mx-auto text-center md:text-left">
+                <ProfessorPhoto src="/professor-dilson.jpg" alt="Professor Dilson Santos, Oficial da reserva da Força Aérea Brasileira" priority={false} />
                 <h3 className="text-2xl font-bold mb-4 text-orange-400">Dilson Santos</h3>
                 <p className="text-base text-gray-300 leading-relaxed text-justify">
-                  O professor Dilson é Oficial R/1 da Força Aérea Brasileira e conduz o Intensivo de SVA (Serviços Administrativos): 7 módulos normativos em 66 aulas gravadas, cobrindo ICA 35-19/2025, NSCA 5-3/2026, RADA-e completo com as atualizações de 2026, Lei nº 14.133/2021, Lei nº 13.954/2019, MP nº 2.215-10/2001 e Decreto nº 4.307/2002. Inclui apostilas em PDF, flashcards, quizzes, 3 mentorias ao vivo (10/12, 14/01 e 28/01) e suporte de dúvidas no WhatsApp em até 24h.
+                  O professor Dilson é Oficial da reserva da Força Aérea Brasileira, oriundo do EAOF, graduado em Administração e pós-graduado em Gestão Pública. Ele conduz o Intensivo de SVA (Serviços Administrativos): 7 módulos normativos em 66 aulas gravadas, cobrindo ICA 35-19/2025, NSCA 5-3/2026, RADA-e completo com as atualizações de 2026, Lei nº 14.133/2021, Lei nº 13.954/2019, MP nº 2.215-10/2001 e Decreto nº 4.307/2002. Inclui apostilas em PDF, flashcards, quizzes, 3 mentorias ao vivo (10/12, 14/01 e 28/01) e suporte de dúvidas no WhatsApp em até 24h.
                 </p>
               </div>
             </div>
