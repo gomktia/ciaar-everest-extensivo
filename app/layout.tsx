@@ -18,7 +18,7 @@ export const metadata = {
     default: "Everest Preparatórios - Intensivo EAOF 2027",
     template: "%s | Everest Preparatórios"
   },
-  description: "Turma Intensiva EAOF 2027: Português, Redação e Regulamentos Comuns para o CIAAR. Aulas gravadas, 3.095 flashcards, 6.213 quizzes, simulados, correção de redações e 11 mentorias ao vivo. 210 alunos aprovados desde 2010.",
+  description: "Turma Intensiva EAOF 2027: Português, Redação, Regulamentos Comuns e SVA para o CIAAR. Aulas gravadas, 3.095 flashcards, 6.213 quizzes, simulados, correção de redações e 14 mentorias ao vivo. 210 alunos aprovados desde 2010.",
   keywords: [
     "EAOF", "EAOF 2027", "CIAAR", "concurso militar", "aeronáutica", "preparatório",
     "português", "redação", "regulamentos militares", "flashcards", "simulados", "Professor Tiago Costa", "Capitão Elói",
@@ -38,7 +38,7 @@ export const metadata = {
   },
   openGraph: {
     title: "Everest Preparatórios - Intensivo EAOF 2027",
-    description: "Turma Intensiva EAOF 2027: Português, Redação e Regulamentos Comuns para o CIAAR, com aulas gravadas, simulados, correção de redações e mentorias ao vivo.",
+    description: "Turma Intensiva EAOF 2027: Português, Redação, Regulamentos Comuns e SVA para o CIAAR, com aulas gravadas, simulados, correção de redações e mentorias ao vivo.",
     url: 'https://ciaar.everestpreparatorios.com.br',
     siteName: 'Everest Preparatórios',
     images: [
@@ -55,7 +55,7 @@ export const metadata = {
   twitter: {
     card: 'summary_large_image',
     title: "Everest Preparatórios - Intensivo EAOF 2027",
-    description: "Turma Intensiva EAOF 2027: Português, Redação e Regulamentos Comuns para o CIAAR.",
+    description: "Turma Intensiva EAOF 2027: Português, Redação, Regulamentos Comuns e SVA para o CIAAR.",
     images: ['/og-image.jpg'],
   },
   robots: {
