@@ -48,11 +48,14 @@ function BotaoCompra({ href, texto }: { href: string; texto: string }) {
 export default function LandingPage() {
   const [isPrivacyModalOpen, setIsPrivacyModalOpen] = useState(false);
   const [isTermsModalOpen, setIsTermsModalOpen] = useState(false);
-  const checkoutUrl = "https://pay.cakto.com.br/g9ith82_1264642";
-  const precoCombo = "R$ 640,00";
-  const precoParcelado = "até 12x de R$ 66,11";
+  const checkoutUrl = "https://pay.cakto.com.br/ey5ywno_1389830";
+  const precoCombo = "R$ 920,00";
+  const precoParcelado = "até 12x de R$ 95,03";
   const precoPix = "4x via Pix (Pagaleve)";
-  const economia = "R$ 320,00";
+  const economia = "R$ 360,00";
+  const checkoutSvaUrl = "https://pay.cakto.com.br/38y37p6_1389696";
+  const precoSva = "R$ 320,00";
+  const precoSvaParcelado = "até 12x de R$ 33,06";
 
   return (
     <>
@@ -300,9 +303,13 @@ export default function LandingPage() {
                           <span>Intensivo de Regulamentos</span>
                           <span className="font-semibold whitespace-nowrap">R$ 340,00</span>
                         </li>
+                        <li className="flex items-center justify-between gap-3">
+                          <span>Intensivo de SVA</span>
+                          <span className="font-semibold whitespace-nowrap">R$ 320,00</span>
+                        </li>
                         <li className="flex items-center justify-between gap-3 border-t border-gray-500/40 pt-3 text-lg font-bold text-gray-200">
                           <span>TOTAL</span>
-                          <span className="whitespace-nowrap line-through opacity-80">R$ 960,00</span>
+                          <span className="whitespace-nowrap line-through opacity-80">R$ 1.280,00</span>
                         </li>
                       </ul>
 
@@ -368,6 +375,10 @@ export default function LandingPage() {
                       <ul className="space-y-3 text-sm mb-6">
                         <li className="flex items-center">
                           <CheckCircle className="w-5 h-5 text-green-400 mr-3" />
+                          <span className="text-green-300 font-semibold">Português + Redação + Regulamentos + SVA</span>
+                        </li>
+                        <li className="flex items-center">
+                          <CheckCircle className="w-5 h-5 text-green-400 mr-3" />
                           <span className="text-green-300 font-semibold">+ de 200 aulas + acervo digital</span>
                         </li>
                         <li className="flex items-center">
@@ -413,6 +424,24 @@ export default function LandingPage() {
                       </div>
                     </CardContent>
                   </Card>
+                </div>
+              </div>
+
+              {/* Turma avulsa — Intensivo de SVA */}
+              <div className="mt-12 px-2">
+                <div className="flex flex-col sm:flex-row items-center justify-between gap-4 rounded-2xl border-2 border-blue-400/40 bg-gradient-to-br from-slate-800/90 to-slate-900/90 p-6 text-center sm:text-left">
+                  <div>
+                    <p className="text-xs font-bold tracking-wide text-blue-300">NOVA TURMA</p>
+                    <h3 className="mt-1 text-2xl font-bold text-white">Intensivo de SVA</h3>
+                    <p className="mt-1 text-gray-300">
+                      {precoSva} ou <span className="font-semibold text-blue-300">{precoSvaParcelado}</span>
+                    </p>
+                  </div>
+                  <a href={checkoutSvaUrl} target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto">
+                    <Button size="lg" className="h-auto w-full sm:w-auto whitespace-normal bg-gradient-to-r from-blue-500 to-cyan-600 hover:from-blue-600 hover:to-cyan-700 text-white font-bold px-6 py-4 border-0">
+                      Quero só o SVA
+                    </Button>
+                  </a>
                 </div>
               </div>
 
