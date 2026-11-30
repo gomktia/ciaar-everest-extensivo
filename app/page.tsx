@@ -135,8 +135,8 @@ export default function LandingPage() {
                   TURMA INTENSIVA
                 </p>
                 <p className="text-lg sm:text-xl md:text-2xl text-gray-200 mb-6 sm:mb-8 max-w-4xl mx-auto leading-relaxed px-4">
-                  A plataforma mais completa para estudar Português, Redação e Regulamentos Comuns para o CIAAR 2027.
-                  <span className="text-orange-400 font-semibold"> + de 200 aulas GRAVADAS (quase 200 horas de Gramática, Redação e Regulamentos), 3.095 flashcards, 6.213 quizzes</span>, simulados, correção de redações e 11 mentorias ao vivo.
+                  A plataforma mais completa para estudar Português, Redação, Regulamentos Comuns e SVA para o CIAAR 2027.
+                  <span className="text-orange-400 font-semibold"> + de 250 aulas GRAVADAS (quase 200 horas de Gramática, Redação e Regulamentos + 66 aulas de SVA), 3.095 flashcards, 6.213 quizzes</span>, simulados, correção de redações e 14 mentorias ao vivo.
                 </p>
                 <p className="text-base sm:text-lg font-bold text-orange-400 mb-4 px-4">
                   Há 16 anos preparando para o CIAAR
@@ -379,15 +379,15 @@ export default function LandingPage() {
                         </li>
                         <li className="flex items-center">
                           <CheckCircle className="w-5 h-5 text-green-400 mr-3" />
-                          <span className="text-green-300 font-semibold">+ de 200 aulas + acervo digital</span>
+                          <span className="text-green-300 font-semibold">+ de 250 aulas + acervo digital</span>
                         </li>
                         <li className="flex items-center">
                           <CheckCircle className="w-5 h-5 text-green-400 mr-3" />
-                          <span className="text-green-300 font-semibold">4 simulados + 4 redações corrigidas</span>
+                          <span className="text-green-300 font-semibold">4 simulados integrados (com SVA) + 4 redações corrigidas</span>
                         </li>
                         <li className="flex items-center">
                           <CheckCircle className="w-5 h-5 text-green-400 mr-3" />
-                          <span className="text-green-300 font-semibold">11 mentorias ao vivo + acesso até 2 dias antes da prova</span>
+                          <span className="text-green-300 font-semibold">14 mentorias ao vivo + acesso até 2 dias antes da prova</span>
                         </li>
                       </ul>
 
@@ -456,14 +456,14 @@ export default function LandingPage() {
                       <TrendingUp className="w-6 h-6 text-white" />
                     </div>
                     <h4 className="font-bold mb-2 text-orange-400">4 Provas Simuladas</h4>
-                    <p className="text-sm text-gray-300">Português + Regulamentos + Redação</p>
+                    <p className="text-sm text-gray-300">Português + Regulamentos + Redação + SVA</p>
                   </div>
                   <div className="bg-gradient-to-br from-[#1e293b] to-[#334155] rounded-lg p-6 border border-orange-500/20">
                     <div className="w-12 h-12 bg-orange-500 rounded-lg flex items-center justify-center mb-4 mx-auto">
                       <Video className="w-6 h-6 text-white" />
                     </div>
-                    <h4 className="font-bold mb-2 text-orange-400">Aulão Final</h4>
-                    <p className="text-sm text-gray-300">Português + Regulamentos + Redação</p>
+                    <h4 className="font-bold mb-2 text-orange-400">Semanão Final</h4>
+                    <p className="text-sm text-gray-300">Revisão de Véspera antes da prova</p>
                   </div>
                 </div>
               </div>
@@ -597,10 +597,10 @@ export default function LandingPage() {
                   A maioria dos cursinhos funciona assim: aula ao vivo em data marcada, você assiste no horário, e se perder, espera o vídeo ficar disponível. Você fica refém do calendário deles.
                 </p>
                 <p>
-                  No Everest, a gente inverteu a lógica: <span className="text-orange-700 font-bold">todas as aulas já estão gravadas</span>. Você investe no curso e começa a assistir na mesma hora. + de 200 aulas gravadas, quase 200 horas de conteúdo de Gramática, Redação e Regulamentos, da teoria à prática — DISPONÍVEIS AGORA, não quando o cronograma deixar.
+                  No Everest, a gente inverteu a lógica: <span className="text-orange-700 font-bold">todas as aulas já estão gravadas</span>. Você investe no curso e começa a assistir na mesma hora. + de 250 aulas gravadas, quase 200 horas de conteúdo de Gramática, Redação e Regulamentos e mais 66 aulas de SVA, da teoria à prática — DISPONÍVEIS AGORA, não quando o cronograma deixar.
                 </p>
                 <p>
-                  E as <span className="text-orange-700 font-bold">11 mentorias ao vivo</span>? Essas são um dos nossos diferenciais: encontros periódicos que NÃO são aulas, são mentorias para você aprender estratégias de resolução de questões que caíram em prova, tirar dúvidas em tempo real, e receber complementações das aulas gravadas de forma personalizada.
+                  E as <span className="text-orange-700 font-bold">14 mentorias ao vivo</span>? Essas são um dos nossos diferenciais: encontros periódicos que NÃO são aulas, são mentorias para você aprender estratégias de resolução de questões que caíram em prova, tirar dúvidas em tempo real, e receber complementações das aulas gravadas de forma personalizada.
                 </p>
               </div>
 
@@ -916,9 +916,9 @@ export default function LandingPage() {
                       <div className="w-12 h-12 bg-gradient-to-r from-orange-500 to-orange-600 rounded-lg flex items-center justify-center mb-4">
                         <Video className="w-6 h-6 text-white" />
                       </div>
-                      <CardTitle className="text-xl text-orange-400">+ de 200 Aulas Gravadas</CardTitle>
+                      <CardTitle className="text-xl text-orange-400">+ de 250 Aulas Gravadas</CardTitle>
                       <CardDescription className="text-gray-300">
-                        quase 200 horas de aulas em 3 cursos em um só, com visualização off-line
+                        4 cursos em um só (Português, Redação, Regulamentos e SVA), com visualização off-line
                       </CardDescription>
                     </CardHeader>
                     <CardContent className="flex-grow flex flex-col justify-end">
@@ -984,9 +984,9 @@ export default function LandingPage() {
                       <div className="w-12 h-12 bg-gradient-to-r from-blue-500 to-blue-600 rounded-lg flex items-center justify-center mb-4">
                         <Target className="w-6 h-6 text-white" />
                       </div>
-                      <CardTitle className="text-xl text-orange-400">4 Simulados (port+reg+red)</CardTitle>
+                      <CardTitle className="text-xl text-orange-400">4 Simulados Integrados</CardTitle>
                       <CardDescription className="text-gray-300">
-                        4 provas simuladas com 4 temas de redação
+                        Português + SVA + Regulamentos + Redação, com 4 temas de redação. O 1º simulado é de 18 a 20/12
                       </CardDescription>
                     </CardHeader>
                     <CardContent className="flex-grow flex flex-col justify-end">
@@ -1016,9 +1016,9 @@ export default function LandingPage() {
                       <div className="w-12 h-12 bg-gradient-to-r from-green-500 to-green-600 rounded-lg flex items-center justify-center mb-4">
                         <Headphones className="w-6 h-6 text-white" />
                       </div>
-                      <CardTitle className="text-xl text-orange-400">11 Mentorias ao Vivo</CardTitle>
+                      <CardTitle className="text-xl text-orange-400">14 Mentorias ao Vivo</CardTitle>
                       <CardDescription className="text-gray-300">
-                        Mentorias ao vivo para dúvidas e prática de questões - início em dezembro
+                        5 de Português, 1 de Redação, 5 de Regulamentos e 3 de SVA, para dúvidas e prática de questões - início em dezembro
                       </CardDescription>
                     </CardHeader>
                     <CardContent className="flex-grow flex flex-col justify-end">
@@ -1288,6 +1288,25 @@ export default function LandingPage() {
             </div>
           </section>
 
+          {/* Professor Dilson Santos Section */}
+          <section className="py-20 bg-black relative overflow-hidden">
+            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+              <div className="text-center mb-16">
+                <h2 className="text-4xl md:text-5xl font-bold mb-6">
+                  Conheça o
+                  <span className="bg-gradient-to-r from-orange-400 to-orange-600 bg-clip-text text-transparent"> Professor Dilson</span>
+                </h2>
+              </div>
+
+              <div className="max-w-3xl mx-auto text-center md:text-left">
+                <h3 className="text-2xl font-bold mb-4 text-orange-400">Dilson Santos</h3>
+                <p className="text-base text-gray-300 leading-relaxed text-justify">
+                  O professor Dilson é Oficial R/1 da Força Aérea Brasileira e conduz o Intensivo de SVA (Serviços Administrativos): 7 módulos normativos em 66 aulas gravadas, cobrindo ICA 35-19/2025, NSCA 5-3/2026, RADA-e completo com as atualizações de 2026, Lei nº 14.133/2021, Lei nº 13.954/2019, MP nº 2.215-10/2001 e Decreto nº 4.307/2002. Inclui apostilas em PDF, flashcards, quizzes, 3 mentorias ao vivo (10/12, 14/01 e 28/01) e suporte de dúvidas no WhatsApp em até 24h.
+                </p>
+              </div>
+            </div>
+          </section>
+
           {/* SEÇÃO 9 — FAQ */}
           <section className="py-20 bg-black relative overflow-hidden">
             {/* Background animado com efeitos LED */}
@@ -1310,7 +1329,7 @@ export default function LandingPage() {
                 {[
                   {
                     q: "1. Como funciona o INTENSIVO EAOF 2027?",
-                    a: "É um curso de preparação focado em Português, Regulamentos e Redação para o concurso CIAAR. Você recebe acesso imediato a todas as aulas gravadas, flashcards, questões, simulados, correção de redação com IA e 11 mentorias ao vivo.",
+                    a: "É um curso de preparação focado em Português, Regulamentos, Redação e SVA para o concurso CIAAR. Você recebe acesso imediato a todas as aulas gravadas, flashcards, questões, simulados, correção de redação com IA e 14 mentorias ao vivo.",
                   },
                   {
                     q: "2. Qual a diferença entre o INTENSIVO, o Semi-Extensivo e o Extensivo EAOF?",
@@ -1322,7 +1341,7 @@ export default function LandingPage() {
                   },
                   {
                     q: "4. Sou civil, esse curso serve para mim?",
-                    a: "Sim. O INTENSIVO cobre Português e Redação, que são as matérias que mais derrubam candidatos civis e militares, além de Regulamentos.",
+                    a: "Sim. O INTENSIVO cobre Português e Redação, que são as matérias que mais derrubam candidatos civis e militares, além de Regulamentos e SVA.",
                   },
                   {
                     q: "5. Como funciona a correção de redação?",
