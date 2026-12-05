@@ -49,22 +49,22 @@ export default function LandingPage() {
   const [isPrivacyModalOpen, setIsPrivacyModalOpen] = useState(false);
   const [isTermsModalOpen, setIsTermsModalOpen] = useState(false);
   const checkoutUrl = "https://pay.cakto.com.br/ey5ywno_1389830";
-  const precoCombo = "R$ 920,00";
-  const precoParcelado = "até 12x de R$ 95,03";
+  const precoCombo = "R$ 1.100,00";
+  const precoParcelado = "até 12x de R$ 113,62";
   const precoPix = "4x via Pix (Pagaleve)";
-  const economia = "R$ 360,00";
+  const economia = "R$ 380,00";
   // Combo sem SVA e cursos avulsos: o Tiago pediu todas as formas de compra na página (30/11).
   // Parcelas conferidas no checkout de cada produto na Cakto.
   const comboSemSva = {
     checkout: "https://pay.cakto.com.br/g9ith82_1264642",
-    preco: "R$ 640,00",
-    parcelado: "até 12x de R$ 66,11",
+    preco: "R$ 840,00",
+    parcelado: "até 12x de R$ 86,76",
   };
   const cursosAvulsos = [
-    { nome: "Intensivo de Português", preco: "R$ 320,00", parcelado: "12x de R$ 33,06", checkout: "https://pay.cakto.com.br/sh9oxcc" },
-    { nome: "Intensivo de Redação", preco: "R$ 300,00", parcelado: "12x de R$ 30,99", checkout: "https://pay.cakto.com.br/e5bp9vp" },
-    { nome: "Intensivo de Regulamentos", preco: "R$ 340,00", parcelado: "12x de R$ 35,12", checkout: "https://pay.cakto.com.br/365nody_1266123" },
-    { nome: "Intensivo de SVA", preco: "R$ 320,00", parcelado: "12x de R$ 33,06", checkout: "https://pay.cakto.com.br/38y37p6_1389696" },
+    { nome: "Intensivo de Português", preco: "R$ 370,00", parcelado: "12x de R$ 38,22", checkout: "https://pay.cakto.com.br/sh9oxcc" },
+    { nome: "Intensivo de Redação", preco: "R$ 350,00", parcelado: "12x de R$ 36,15", checkout: "https://pay.cakto.com.br/e5bp9vp" },
+    { nome: "Intensivo de Regulamentos", preco: "R$ 390,00", parcelado: "12x de R$ 40,29", checkout: "https://pay.cakto.com.br/365nody_1266123" },
+    { nome: "Intensivo de SVA", preco: "R$ 370,00", parcelado: "12x de R$ 38,22", checkout: "https://pay.cakto.com.br/38y37p6_1389696" },
   ];
 
   return (
@@ -301,25 +301,15 @@ export default function LandingPage() {
 
                     <CardContent className="pb-6">
                       <ul className="space-y-3 text-sm text-gray-300 mb-6">
-                        <li className="flex items-center justify-between gap-3">
-                          <span>Intensivo de Português</span>
-                          <span className="font-semibold whitespace-nowrap">R$ 320,00</span>
-                        </li>
-                        <li className="flex items-center justify-between gap-3">
-                          <span>Intensivo de Redação</span>
-                          <span className="font-semibold whitespace-nowrap">R$ 300,00</span>
-                        </li>
-                        <li className="flex items-center justify-between gap-3">
-                          <span>Intensivo de Regulamentos</span>
-                          <span className="font-semibold whitespace-nowrap">R$ 340,00</span>
-                        </li>
-                        <li className="flex items-center justify-between gap-3">
-                          <span>Intensivo de SVA</span>
-                          <span className="font-semibold whitespace-nowrap">R$ 320,00</span>
-                        </li>
+                        {cursosAvulsos.map((curso) => (
+                          <li key={curso.nome} className="flex items-center justify-between gap-3">
+                            <span>{curso.nome}</span>
+                            <span className="font-semibold whitespace-nowrap">{curso.preco}</span>
+                          </li>
+                        ))}
                         <li className="flex items-center justify-between gap-3 border-t border-gray-500/40 pt-3 text-lg font-bold text-gray-200">
                           <span>TOTAL</span>
-                          <span className="whitespace-nowrap line-through opacity-80">R$ 1.280,00</span>
+                          <span className="whitespace-nowrap line-through opacity-80">R$ 1.480,00</span>
                         </li>
                       </ul>
 
